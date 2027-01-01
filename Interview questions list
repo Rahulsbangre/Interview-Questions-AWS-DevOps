@@ -1,0 +1,630 @@
+- What are the different types of storage in Azure?
+- How do you implement Auto Scaling in Azure?
+- What is the difference between Azure App Service and Azure Function?
+- How do you secure secrets using Azure Key Vault?
+- What is the use of Azure VNet and Subnet?
+- What is NSG? How do you configure it?
+- How do you design a Highly Available architecture in Azure?
+- Explain Azure Load Balancer vs Application Gateway
+- How do you monitor applications using Azure Monitor & Log Analytics?
+- What is the difference between ARM Templates and Bicep?
+- How do you handle disaster recovery in Azure?
+- What is Azure DevOps? How do you use pipelines?
+- What are Availability Zones vs Availability Sets?
+- Explain how you configure RBAC in Azure
+- What is the difference between Managed Identity and Service Principal?
+- How do you configure Private Endpoints in Azure?
+- What is the difference between Public IP and Private IP in Azure?
+- Explain how Azure Traffic Manager works
+- What is the purpose of Application Insights?
+- How do you create CI/CD pipelines in Azure DevOps?
+- What is the difference between Build Pipeline and Release Pipeline?
+- Explain Azure Service Bus use case
+- How do you handle secrets in Azure DevOps pipelines?
+- What is the purpose of Managed Disk in Azure?
+- Describe Azure Blob Storage tiers
+- What is Azure Firewall and when to use it?
+- Explain Cross-Region Replication
+- How do you backup and restore Azure VM?
+- What are Resource Groups? Why do we need them?
+- Difference between Standard and Premium Load Balancer?
+- How will you troubleshoot 500 error in App Service?
+- What is Azure Policy? Give an example
+- How do you enforce security best practices in Azure?
+- What is ACR and how do you use it?
+- How do you integrate ACR with AKS?
+- How do you design a CI/CD pipeline for microservices running in Kubernetes?
+- How do you implement zero-downtime deployments in Jenkins or GitHub Actions?
+- How do you secure pipelines against supply chain attacks?
+- How do you manage parallel builds and artifacts in Jenkins/GitLab?
+- Explain blue/green vs canary deployments—when would you choose one over the other?
+- How do you optimize a Dockerfile for performance and security?
+- How do you handle secrets inside containers?
+- Explain image layering in Docker—how can it cause cache busting?
+- What strategies do you use for debugging container networking issues?-0-
+-  How do you run multi-container apps in production without Compose?
+- How does Kubernetes handle self-healing at pod and node level?
+- Difference between ReplicaSet, Deployment, StatefulSet, and DaemonSet?
+- How do you troubleshoot CrashLoopBackOff or ImagePullBackOff errors?
+- How do you implement PodDisruptionBudgets and why are they critical?
+- What’s the role of etcd in Kubernetes, and how do you back it up?
+- How do you secure a Kubernetes cluster (RBAC, PSP, NetworkPolicy-?
+- How do you handle drift detection in Terraform?
+- What’s the impact of terraform refresh vs terraform plan?
+- How do you structure large Terraform projects using workspaces and modules?
+- How do you manage state locking and avoid conflicts in remote backends?
+- How do you test Terraform code before deploying to production?
+- How do you design an auto-scaling strategy in AWS for high-traffic apps?
+- How do you secure an S3 bucket used for static website hosting?
+- How do you monitor Kubernetes clusters with Prometheus and Grafana?
+- How do you implement centralized logging across distributed microservices?
+- Explain chaos engineering—how would you use it in production?
+- How do you troubleshoot a memory leak in a production Linux server?
+- How do you handle zombie and orphan processes?
+- How do you debug high I/O latency in Linux systems?
+- How do you investigate intermittent packet loss between containers or nodes?
+- How do you design a secure and scalable Azure Virtual Network (VNet) architecture? 
+- What’s your approach to implementing CI/CD pipelines in **Azure DevOps** for infrastructure and applications? 
+- Explain how you’d containerize applications using **Azure Kubernetes Service (AKS)** 
+- How do you integrate Key Vault, Azure AD, and App Services for secure access management? 
+- Describe the difference between Azure Monitor, Log Analytics, and Application Insights 
+- How do you manage multi‑environment deployments (Dev, QA, Prod) in Azure pipelines? 
+- What’s your strategy for managing infrastructure as code using ARM Templates or Terraform? 
+- How do you handle rolling or blue‑green deployments in AKS or App Service? 
+- What’s Azure Policy, and how do you use it for compliance and governance? 
+- How do you troubleshoot slow performance in an Azure‑based distributed system? 
+- How do you debug a production issue when logs show no errors?
+- What steps do you follow when application latency suddenly increases?
+- How do you identify the root cause when metrics look normal but users complain?
+- What do you check first when a Kubernetes pod is running but traffic fails?
+- How do you troubleshoot intermittent failures that can’t be reproduced?
+- How do you verify whether a deployment actually changed runtime behaviour?
+- What do you analyze when database connections are exhausted but CPU is low?
+- How do you approach an incident involving multiple dependent services?
+- What signals do you trust most during a live production outage?
+- How do you confirm whether autoscaling is working as expected?
+- How do you debug a pipeline that succeeds but produces a faulty release?
+- What would you investigate if a rollback doesn’t resolve the issue?
+- How do you detect configuration drift in production systems?
+- What checks do you perform before declaring an incident resolved?
+- How do you prioritize actions during a high-severity outage?
+- What is the difference between IAM User, IAM Role, and IAM Policy?
+- What is a Permission Boundary?
+- If role policy allows RDS but permission boundary denies RDS, can you access RDS?
+- How does cross-account role work?
+- Scenario: EC2 in Account A needs to access S3 bucket in Account B — how do you do it?
+- What are S3 Events?
+- What does SNS do?
+- Can - SNS topic send messages to 2 SQS queues based on message type? 
+- Write a Lambda function to fetch messages from SQS
+- If you print the event in an SQS-triggered Lambda, what will you see?
+- What is a VPC Endpoint?
+- Does DynamoDB support both interface and gateway endpoints?
+- What source control tool do you use?
+- How do you rollback code in Git?
+- What is git revert vs git reset?
+- What is git squash? What's the purpose?
+- Write a simple Jenkins pipeline: Git checkout + Terraform deploy + variables?
+- Explain the Jenkinsfile step-by-step?
+- What is a Terraform workspace?
+- What is a Terraform backend?
+- What is a null_resource?
+- What are the types of provisioners? (local-exec, remote-exec, file)
+- What Docker repository have you used?
+- What things are available inside a Dockerfile?
+- Difference between Dockerfile and Docker Compose
+- What is Docker Swarm?
+- What type of Kubernetes have you worked with? (AKS, EKS, etc)
+- What is the EKS plugin? (You clarified EKS add-ons)
+- What is Karpenter?
+- What’s the difference between Security Groups and NACLs?
+- How do you design a highly available architecture in AWS?
+- When would you use S3 vs EFS vs EBS?
+- What’s the difference between Auto Scaling and Load Balancing?
+- Explain how IAM roles differ from IAM users
+- What are Spot, On-Demand, and Reserved Instances?
+- How does AWS VPC networking work?
+- What’s the difference between an image and a container?
+- How do you reduce the size of a Docker image?
+- What is a Docker multi-stage build and why use it?
+- How do you persist data inside containers?
+- Explain how Docker networking works
+- Why should you avoid “latest” tags in production?
+- What’s the difference between a Deployment, StatefulSet, and DaemonSet?
+- Explain how services (ClusterIP, NodePort, LoadBalancer) differ
+- What is the role of etcd?
+- How does Kubernetes handle pod scheduling?
+- What is a ConfigMap vs Secret?
+- What are liveness and readiness probes?2-
+- What is the Kubernetes Metrics Server used for?
+- What’s the difference between a module and a resource?
+- Explain what "terraform state" is and why it matters
+- How do you manage secrets in Terraform?
+- What is the difference between terraform apply and terraform plan?
+- How do you handle Terraform in a multi-environment setup? (dev / stage / prod)
+- What is a Security Group in EC2?
+- What is the difference between public and private EC2 instances?
+- Suppose a web EC2 instance should be publicly accessible, while application and database EC2 instances remain private How would you configure the subnets and security?
+- Suppose you need to handle millions of requests per second Which load balancer would you use, and why?
+- How do you resolve merge conflicts?
+- You committed code to the wrong branch How would you fix it?
+- How do you implement parallel stages in Jenkins?
+- What are quality gates? Or, how do you confirm that a built artifact is good?
+- During a deployment, your CI/CD pipeline fails unexpectedly What approach would you take to troubleshoot and fix the problem?
+- One container needs to communicate with another container How would you do it?
+- How do you update configuration without rebuilding Docker images?
+- How do you reduce Docker image size?
+- Have you deployed any application to EKS? If yes, how?
+- Suppose one service is responding slowly while other services are healthy How would you troubleshoot the issue?
+- Describe the blue-green deployment strategy What benefits and potential challenges do you see when implementing it in a cloud environment?
+- What is the toughest challenge you have faced while working with EKS clusters?
+- Describe how you manage infrastructure changes using tools like Terraform What challenges have you encountered?2
+- What monitoring tools have you used? Can you explain which components you monitored?
+- How do you investigate and troubleshoot an issue when a server is very slow?
+- What are the best practices in Ansible?
+- What is the purpose of storing the Terraform state file in Amazon S3?
+- Write a basic Dockerfile-
+- Explain how to build a Docker image and deploy it to Kubernetes using CI/CD
+(Write Dockerfile, Kubernetes Deployment manifest, and Jenkins pipeline stages)
+- Write a Terraform configuration to create an S3 bucket-
+- What is Blue/Green deployment?
+- How does a Rolling Update work?
+- How does a Canary Deployment work?
+- What is an Ingress Controller in Kubernetes?
+- What are terraform taint and terraform import, and when do you use them?
+- A pod is continuously restarting and entering CrashLoopBackOff- How would you troubleshoot it?
+- How do you migrate Jenkins to GitHub Actions?
+- You accidentally ran terraform destroy instead of terraform apply- How would you handle this situation?
+- Can you explain your hands-on experience with Kubernetes?
+- What security best practices have you implemented in Kubernetes?
+- Where and how do you store secrets securely?
+- Why are you looking to move on from your current organization?
+- Which cloud are you using & which AWS services are you using?
+- Tell me the difference between Public Subnet vs Private Subnet?
+- What is a namespace in Kubernetes?
+- What is the role of the state file in Terraform?
+- What are the most useful Terraform commands?
+- Have you worked on Terraform? How do you manage the state file? What is the Terraform architecture you are using?
+- Same Terraform file: if two people are working on it, how do you know if someone has created resources or not?
+- Suppose you are working on a Terraform script for EC2 infrastructure creation- A team member makes changes in the AWS Console, but your Terraform template is different- How do you fetch those changes into your Terraform template?
+- What is your application technology stack?
+- Which CI/CD tool are you using?
+- Tell me step by step, from basic to end level, how you deploy your Java application on an EC2 server?
+- How do you connect to an EC2 instance?
+- In Terraform, how do you connect to ECR?
+- In Kubernetes, what is RBAC?
+- How do you monitor the logs for pods running in an EKS cluster?
+- Are you using volume mounts? Using volume mount services or without volume mounts?
+- What is PVC?
+- What is ADD in a Dockerfile? What is the difference between CMD and ENTRYPOINT?
+- Tell the command in Ubuntu: if a process is running, how do you kill that process?
+- What are your daily responsibilities as a DevOps engineer?
+- Have you worked with monitoring and logging tools like Prometheus, Grafana, or ELK Stack?
+- Can you describe the CI/CD workflow in your project?
+- How do you handle the continuous delivery (CD) aspect in your projects?
+- What methods do you use to check for code vulnerabilities?
+- What AWS services are you proficient in
+- How would you access data in an S3 bucket from Account A when your application is running on an EC2 instance in Account B?
+- How do containerisation technologies like Docker and Kubernetes simplify application deployment and management?
+- How do you provide access to an S3 bucket, and what permissions need to be set on the bucket side?
+- How can Instance 2, with a static IP, communicate with Instance 1, which is in a private subnet and mapped to a multi-AZ load balancer?
+- For an EC2 instance in a private subnet, how can it verify and download required packages from the internet without using a NAT gateway or bastion host? Are there any other AWS services that can facilitate this?
+- What is the typical latency for a load balancer, and if you encounter high latency, what monitoring steps would you take?
+- If your application is hosted in S3 and users are in different geographic locations, how can you reduce latency?
+- Can you share an example of a complex automation script you've written?
+- How do you approach troubleshooting and debugging automation scripts?
+- Which services can be integrated with a CDN (Content Delivery Network)?
+- How do you dynamically retrieve VPC details from AWS to create an EC2 instance using IaC, can you write the code?
+- How do you manage unmanaged AWS resources in Terraform?
+- How do you pass arguments to a VPC while using the `terraform import` command?
+- What are the prerequisites before importing a VPC in Terraform?
+- If an S3 bucket was created through Terraform but someone manually added a policy to it, how do you handle this situation using IaC?
+- Have you upgraded any Kubernetes clusters?
+- How do you deploy an application in a Kubernetes cluster?
+- How do you communicate with a Jenkins server and a Kubernetes cluster?
+- Do you only update Docker images in Kubernetes, or do you also update replicas, storage levels, and CPU allocation?
+How do you design a highly available architecture across Multi-AZ & Multi-Region?
+ - Share a real scenario where Auto Scaling didn’t scale properly — what was the root cause?
+ - How do you secure cross-account access using IAM roles?
+ - You have 100+ microservices on ECS/EKS — how do you manage deployments and rollbacks?
+ - A production pipeline deployment failed — walk through your troubleshooting steps-
+ - Explain your CI/CD pipeline architecture (CodePipeline / Jenkins / GitHub Actions)-
+ - How do you ensure zero-downtime deployments? Share a real example-
+ - What metrics do you monitor for EC2, ECS, and RDS in CloudWatch?
+ - How do you implement centralized logging for microservices?
+ - Describe an incident where an EC2 instance crashed — what did you do?
+ - How do you implement secret rotation (Secrets Manager / Parameter Store)?
+ - A service is slow — how do you debug AWS performance issues?
+ - How do you optimize AWS cost (EC2, NAT Gateway, S3)?
+ - What is your DR & Backup strategy for production workloads?
+ - Describe your IaC strategy using Terraform or CloudFormation-
+ - How do you handle RDS Multi-AZ failover?
+ - Explain Blue-Green vs Canary deployments with real examples-
+ - How do you build microservices with API Gateway + Lambda?
+ - Best practices for enterprise-level VPC design?
+ - Share a real production outage — what did you learn?
+ - How do you design a fault-tolerant system if one AZ goes down?
+ - Strategies for zero-downtime database migration?
+ - How do you handle throttling in API Gateway?
+ - How do you troubleshoot high ALB latency?
+ - Approach for centralized secrets for 100+ microservices?
+ - How do you automate ECS/EKS node scaling?
+ - Pods are getting evicted in EKS — how do you fix it?
+ - How do you design an observability stack (CloudWatch / Prometheus / Grafana)?
+ - How do you implement distributed tracing for microservices?
+ - How do you rotate IAM access keys automatically?
+ - How do you handle sudden traffic spikes from 10K → 200K users?
+ - A deployment increased CPU usage — how do you roll back & debug?
+ - How do you secure S3 buckets in a multi-account setup?
+ - ECS service stuck in PROVISIONING — how do you resolve it?
+ - How do you implement Blue/Green deployments for EKS?
+ - What is the difference between Kubernetes Ingress and Istio?
+ - Have you configured secrets or handled Terraform state files? Explain your experience-
+ - If a node has 10 pods running, where 7 are healthy and 3 are failing, how would you troubleshoot and fix the issue?
+ - What specific actions or implementations have you done to make your infrastructure more reliable?
+ - If the CI stage succeeds but the CD stage fails in Jenkins, how would you debug and resolve it?
+ - Which tools have you used to build a complete CI/CD pipeline?
+ - If you encounter a secret-related error in your application or pipeline, how would you troubleshoot it?
+ - What is the difference between Horizontal Scaling and Vertical Scaling?
+ - What is etcd, and why is it important in Kubernetes?
+ - What is an Error Budget, and why is it important?
+ - Can you explain SLI, SLO, and SLA with real-world examples?
+ - What is the default Prometheus port number?
+ - What is toil, and how do you reduce it in DevOps/SRE teams?
+ - Why is horizontal scaling generally preferred over vertical scaling?
+ - What are the Golden Signals of Monitoring?
+- Explain your project architecture and CI/CD pipeline-
+- What is Docker? Difference between image and container?
+- What is Kubernetes? Explain its architecture-
+- What is a Pod, Service, and Deployment?
+- Difference between Rolling, Blue-Green, and Canary deployments-
+- What is Terraform? What is state file?
+- Difference between public and private subnets in AWS-
+- What is IAM? Difference between role and policy?
+- What is a Load Balancer and how does it work?
+- What is Git branching strategy?
+- How do you monitor applications in production?
+- What is DNS and how does it work?
+- How do you scale an application in Kubernetes?
+- How do you secure container images in Kubernetes?
+- What is the role of Amazon CloudFront in an architecture?
+- How do you design disaster recovery for Amazon RDS?
+- A developer cannot access a S3 bucket- What will you check?
+- You are facing latency issues in an EKS cluster- How do you troubleshoot?
+- AWS Lambda is failing internally- What are your debugging steps?
+- CI/CD pipeline is not able to connect to GitLab- What will you check?
+- Kubernetes is not able to expose a pod- What could be the issue?
+- Pods are running but users are getting 503 errors- How do you debug?
+- Terraform apply failed midway - how do you recover safely?
+- How do you handle secrets securely across multiple environments?
+- What are the different types of storage in Azure?
+- How do you implement Auto Scaling in Azure?
+- What is the difference between Azure App Service and Azure Function?
+- How do you secure secrets using Azure Key Vault?
+- What is the use of Azure VNet and Subnet?
+- What is NSG? How do you configure it?
+- How do you design a Highly Available architecture in Azure?
+- Explain Azure Load Balancer vs Application Gateway
+- How do you monitor applications using Azure Monitor & Log Analytics?
+- What is the difference between ARM Templates and Bicep?
+- How do you handle disaster recovery in Azure?
+- What is Azure DevOps? How do you use pipelines?
+- What are Availability Zones vs Availability Sets?
+- Explain how you configure RBAC in Azure
+- What is the difference between Managed Identity and Service Principal?
+- How do you configure Private Endpoints in Azure?
+- What is the difference between Public IP and Private IP in Azure?
+- Explain how Azure Traffic Manager works
+- What is the purpose of Application Insights?
+- How do you create CI/CD pipelines in Azure DevOps?
+- What is the difference between Build Pipeline and Release Pipeline?
+- Explain Azure Service Bus use case
+- How do you handle secrets in Azure DevOps pipelines?
+- What is the purpose of Managed Disk in Azure?
+- Describe Azure Blob Storage tiers
+- What is Azure Firewall and when to use it?
+- Explain Cross-Region Replication
+- How do you backup and restore Azure VM?
+- What are Resource Groups? Why do we need them?
+- Difference between Standard and Premium Load Balancer?
+- How will you troubleshoot 500 error in App Service?
+- What is Azure Policy? Give an example
+- How do you enforce security best practices in Azure?
+- What is ACR and how do you use it?
+- How do you integrate ACR with AKS?
+- How do you design a CI/CD pipeline for microservices running in Kubernetes?
+- How do you implement zero-downtime deployments in Jenkins or GitHub Actions?
+- How do you secure pipelines against supply chain attacks?
+- How do you manage parallel builds and artifacts in Jenkins/GitLab?
+- Explain blue/green vs canary deployments—when would you choose one over the other?
+- How do you optimize a Dockerfile for performance and security?
+- How do you handle secrets inside containers?
+- Explain image layering in Docker—how can it cause cache busting?
+- What strategies do you use for debugging container networking issues?-0-
+-  How do you run multi-container apps in production without Compose?
+- How does Kubernetes handle self-healing at pod and node level?
+- Difference between ReplicaSet, Deployment, StatefulSet, and DaemonSet?
+- How do you troubleshoot CrashLoopBackOff or ImagePullBackOff errors?
+- How do you implement PodDisruptionBudgets and why are they critical?
+- What’s the role of etcd in Kubernetes, and how do you back it up?
+- How do you secure a Kubernetes cluster (RBAC, PSP, NetworkPolicy-?
+- How do you handle drift detection in Terraform?
+- What’s the impact of terraform refresh vs terraform plan?
+- How do you structure large Terraform projects using workspaces and modules?
+- How do you manage state locking and avoid conflicts in remote backends?
+- How do you test Terraform code before deploying to production?
+- How do you design an auto-scaling strategy in AWS for high-traffic apps?
+- How do you secure an S3 bucket used for static website hosting?
+- How do you monitor Kubernetes clusters with Prometheus and Grafana?
+- How do you implement centralized logging across distributed microservices?
+- Explain chaos engineering—how would you use it in production?
+- How do you troubleshoot a memory leak in a production Linux server?
+- How do you handle zombie and orphan processes?
+- How do you debug high I/O latency in Linux systems?
+- How do you investigate intermittent packet loss between containers or nodes?
+- How do you design a secure and scalable Azure Virtual Network (VNet) architecture? 
+- What’s your approach to implementing CI/CD pipelines in **Azure DevOps** for infrastructure and applications? 
+- Explain how you’d containerize applications using **Azure Kubernetes Service (AKS)** 
+- How do you integrate Key Vault, Azure AD, and App Services for secure access management? 
+- Describe the difference between Azure Monitor, Log Analytics, and Application Insights 
+- How do you manage multi‑environment deployments (Dev, QA, Prod) in Azure pipelines? 
+- What’s your strategy for managing infrastructure as code using ARM Templates or Terraform? 
+- How do you handle rolling or blue‑green deployments in AKS or App Service? 
+- What’s Azure Policy, and how do you use it for compliance and governance? 
+- How do you troubleshoot slow performance in an Azure‑based distributed system? 
+- How do you debug a production issue when logs show no errors?
+- What steps do you follow when application latency suddenly increases?
+- How do you identify the root cause when metrics look normal but users complain?
+- What do you check first when a Kubernetes pod is running but traffic fails?
+- How do you troubleshoot intermittent failures that can’t be reproduced?
+- How do you verify whether a deployment actually changed runtime behaviour?
+- What do you analyze when database connections are exhausted but CPU is low?
+- How do you approach an incident involving multiple dependent services?
+- What signals do you trust most during a live production outage?
+- How do you confirm whether autoscaling is working as expected?
+- How do you debug a pipeline that succeeds but produces a faulty release?
+- What would you investigate if a rollback doesn’t resolve the issue?
+- How do you detect configuration drift in production systems?
+- What checks do you perform before declaring an incident resolved?
+- How do you prioritize actions during a high-severity outage?
+- What is the difference between IAM User, IAM Role, and IAM Policy?
+- What is a Permission Boundary?
+- If role policy allows RDS but permission boundary denies RDS, can you access RDS?
+- How does cross-account role work?
+- Scenario: EC2 in Account A needs to access S3 bucket in Account B — how do you do it?
+- What are S3 Events?
+- What does SNS do?
+- Can - SNS topic send messages to 2 SQS queues based on message type? 
+- Write a Lambda function to fetch messages from SQS
+- If you print the event in an SQS-triggered Lambda, what will you see?
+- What is a VPC Endpoint?
+- Does DynamoDB support both interface and gateway endpoints?
+- What source control tool do you use?
+- How do you rollback code in Git?
+- What is git revert vs git reset?
+- What is git squash? What's the purpose?
+- Write a simple Jenkins pipeline: Git checkout + Terraform deploy + variables?
+- Explain the Jenkinsfile step-by-step?
+- What is a Terraform workspace?
+- What is a Terraform backend?
+- What is a null_resource?
+- What are the types of provisioners? (local-exec, remote-exec, file)
+- What Docker repository have you used?
+- What things are available inside a Dockerfile?
+- Difference between Dockerfile and Docker Compose
+- What is Docker Swarm?
+- What type of Kubernetes have you worked with? (AKS, EKS, etc)
+- What is the EKS plugin? (You clarified EKS add-ons)
+- What is Karpenter?
+- What’s the difference between Security Groups and NACLs?
+- How do you design a highly available architecture in AWS?
+- When would you use S3 vs EFS vs EBS?
+- What’s the difference between Auto Scaling and Load Balancing?
+- Explain how IAM roles differ from IAM users
+- What are Spot, On-Demand, and Reserved Instances?
+- How does AWS VPC networking work?
+- What’s the difference between an image and a container?
+- How do you reduce the size of a Docker image?
+- What is a Docker multi-stage build and why use it?
+- How do you persist data inside containers?
+- Explain how Docker networking works
+- Why should you avoid “latest” tags in production?
+- What’s the difference between a Deployment, StatefulSet, and DaemonSet?
+- Explain how services (ClusterIP, NodePort, LoadBalancer) differ
+- What is the role of etcd?
+- How does Kubernetes handle pod scheduling?
+- What is a ConfigMap vs Secret?
+- What are liveness and readiness probes?2-
+- What is the Kubernetes Metrics Server used for?
+- What’s the difference between a module and a resource?
+- Explain what "terraform state" is and why it matters
+- How do you manage secrets in Terraform?
+- What is the difference between terraform apply and terraform plan?
+- How do you handle Terraform in a multi-environment setup? (dev / stage / prod)
+- What is a Security Group in EC2?
+- What is the difference between public and private EC2 instances?
+- Suppose a web EC2 instance should be publicly accessible, while application and database EC2 instances remain private How would you configure the subnets and security?
+- Suppose you need to handle millions of requests per second Which load balancer would you use, and why?
+- How do you resolve merge conflicts?
+- You committed code to the wrong branch How would you fix it?
+- How do you implement parallel stages in Jenkins?
+- What are quality gates? Or, how do you confirm that a built artifact is good?
+- During a deployment, your CI/CD pipeline fails unexpectedly What approach would you take to troubleshoot and fix the problem?
+- One container needs to communicate with another container How would you do it?
+- How do you update configuration without rebuilding Docker images?
+- How do you reduce Docker image size?
+- Have you deployed any application to EKS? If yes, how?
+- Suppose one service is responding slowly while other services are healthy How would you troubleshoot the issue?
+- Describe the blue-green deployment strategy What benefits and potential challenges do you see when implementing it in a cloud environment?
+- What is the toughest challenge you have faced while working with EKS clusters?
+- Describe how you manage infrastructure changes using tools like Terraform What challenges have you encountered?2
+- What monitoring tools have you used? Can you explain which components you monitored?
+- How do you investigate and troubleshoot an issue when a server is very slow?
+- What are the best practices in Ansible?
+- What is the purpose of storing the Terraform state file in Amazon S3?
+- Write a basic Dockerfile-
+- Explain how to build a Docker image and deploy it to Kubernetes using CI/CD
+(Write Dockerfile, Kubernetes Deployment manifest, and Jenkins pipeline stages)
+- Write a Terraform configuration to create an S3 bucket-
+- What is Blue/Green deployment?
+- How does a Rolling Update work?
+- How does a Canary Deployment work?
+- What is an Ingress Controller in Kubernetes?
+- What are terraform taint and terraform import, and when do you use them?
+- A pod is continuously restarting and entering CrashLoopBackOff- How would you troubleshoot it?
+- How do you migrate Jenkins to GitHub Actions?
+- You accidentally ran terraform destroy instead of terraform apply- How would you handle this situation?
+- Can you explain your hands-on experience with Kubernetes?
+- What security best practices have you implemented in Kubernetes?
+- Where and how do you store secrets securely?
+- Why are you looking to move on from your current organization?
+- Which cloud are you using & which AWS services are you using?
+- Tell me the difference between Public Subnet vs Private Subnet?
+- What is a namespace in Kubernetes?
+- What is the role of the state file in Terraform?
+- What are the most useful Terraform commands?
+- Have you worked on Terraform? How do you manage the state file? What is the Terraform architecture you are using?
+- Same Terraform file: if two people are working on it, how do you know if someone has created resources or not?
+- Suppose you are working on a Terraform script for EC2 infrastructure creation- A team member makes changes in the AWS Console, but your Terraform template is different- How do you fetch those changes into your Terraform template?
+- What is your application technology stack?
+- Which CI/CD tool are you using?
+- Tell me step by step, from basic to end level, how you deploy your Java application on an EC2 server?
+- How do you connect to an EC2 instance?
+- In Terraform, how do you connect to ECR?
+- In Kubernetes, what is RBAC?
+- How do you monitor the logs for pods running in an EKS cluster?
+- Are you using volume mounts? Using volume mount services or without volume mounts?
+- What is PVC?
+- What is ADD in a Dockerfile? What is the difference between CMD and ENTRYPOINT?
+- Tell the command in Ubuntu: if a process is running, how do you kill that process?
+- What are your daily responsibilities as a DevOps engineer?
+- Have you worked with monitoring and logging tools like Prometheus, Grafana, or ELK Stack?
+- Can you describe the CI/CD workflow in your project?
+- How do you handle the continuous delivery (CD) aspect in your projects?
+- What methods do you use to check for code vulnerabilities?
+- What AWS services are you proficient in
+- How would you access data in an S3 bucket from Account A when your application is running on an EC2 instance in Account B?
+- How do containerisation technologies like Docker and Kubernetes simplify application deployment and management?
+- How do you provide access to an S3 bucket, and what permissions need to be set on the bucket side?
+- How can Instance 2, with a static IP, communicate with Instance 1, which is in a private subnet and mapped to a multi-AZ load balancer?
+- For an EC2 instance in a private subnet, how can it verify and download required packages from the internet without using a NAT gateway or bastion host? Are there any other AWS services that can facilitate this?
+- What is the typical latency for a load balancer, and if you encounter high latency, what monitoring steps would you take?
+- If your application is hosted in S3 and users are in different geographic locations, how can you reduce latency?
+- Can you share an example of a complex automation script you've written?
+- How do you approach troubleshooting and debugging automation scripts?
+- Which services can be integrated with a CDN (Content Delivery Network)?
+- How do you dynamically retrieve VPC details from AWS to create an EC2 instance using IaC, can you write the code?
+- How do you manage unmanaged AWS resources in Terraform?
+- How do you pass arguments to a VPC while using the `terraform import` command?
+- What are the prerequisites before importing a VPC in Terraform?
+- If an S3 bucket was created through Terraform but someone manually added a policy to it, how do you handle this situation using IaC?
+- Have you upgraded any Kubernetes clusters?
+- How do you deploy an application in a Kubernetes cluster?
+- How do you communicate with a Jenkins server and a Kubernetes cluster?
+- Do you only update Docker images in Kubernetes, or do you also update replicas, storage levels, and CPU allocation?
+- How do you design a highly available architecture across Multi-AZ & Multi-Region?
+ - Share a real scenario where Auto Scaling didn’t scale properly — what was the root cause?
+ - How do you secure cross-account access using IAM roles?
+ - You have 100+ microservices on ECS/EKS — how do you manage deployments and rollbacks?
+ - A production pipeline deployment failed — walk through your troubleshooting steps-
+ - Explain your CI/CD pipeline architecture (CodePipeline / Jenkins / GitHub Actions)-
+ - How do you ensure zero-downtime deployments? Share a real example-
+ - What metrics do you monitor for EC2, ECS, and RDS in CloudWatch?
+ - How do you implement centralized logging for microservices?
+ - Describe an incident where an EC2 instance crashed — what did you do?
+ - How do you implement secret rotation (Secrets Manager / Parameter Store)?
+ - A service is slow — how do you debug AWS performance issues?
+ - How do you optimize AWS cost (EC2, NAT Gateway, S3)?
+ - What is your DR & Backup strategy for production workloads?
+ - Describe your IaC strategy using Terraform or CloudFormation-
+ - How do you handle RDS Multi-AZ failover?
+ - Explain Blue-Green vs Canary deployments with real examples-
+ - How do you build microservices with API Gateway + Lambda?
+ - Best practices for enterprise-level VPC design?
+ - Share a real production outage — what did you learn?
+ - How do you design a fault-tolerant system if one AZ goes down?
+ - Strategies for zero-downtime database migration?
+ - How do you handle throttling in API Gateway?
+ - How do you troubleshoot high ALB latency?
+ - Approach for centralized secrets for 100+ microservices?
+ - How do you automate ECS/EKS node scaling?
+ - Pods are getting evicted in EKS — how do you fix it?
+ - How do you design an observability stack (CloudWatch / Prometheus / Grafana)?
+ - How do you implement distributed tracing for microservices?
+ - How do you rotate IAM access keys automatically?
+ - How do you handle sudden traffic spikes from 10K → 200K users?
+ - A deployment increased CPU usage — how do you roll back & debug?
+ - How do you secure S3 buckets in a multi-account setup?
+ - ECS service stuck in PROVISIONING — how do you resolve it?
+ - How do you implement Blue/Green deployments for EKS?
+ - What is the difference between Kubernetes Ingress and Istio?
+ - Have you configured secrets or handled Terraform state files? Explain your experience-
+ - If a node has 10 pods running, where 7 are healthy and 3 are failing, how would you troubleshoot and fix the issue?
+ - What specific actions or implementations have you done to make your infrastructure more reliable?
+ - If the CI stage succeeds but the CD stage fails in Jenkins, how would you debug and resolve it?
+ - Which tools have you used to build a complete CI/CD pipeline?
+ - If you encounter a secret-related error in your application or pipeline, how would you troubleshoot it?
+ - What is the difference between Horizontal Scaling and Vertical Scaling?
+ - What is etcd, and why is it important in Kubernetes?
+ - What is an Error Budget, and why is it important?
+ - Can you explain SLI, SLO, and SLA with real-world examples?
+ - What is the default Prometheus port number?
+ - What is toil, and how do you reduce it in DevOps/SRE teams?
+ - Why is horizontal scaling generally preferred over vertical scaling?
+ - What are the Golden Signals of Monitoring?
+- Explain your project architecture and CI/CD pipeline-
+- What is Docker? Difference between image and container?
+- What is Kubernetes? Explain its architecture-
+- What is a Pod, Service, and Deployment?
+- Difference between Rolling, Blue-Green, and Canary deployments-
+- What is Terraform? What is state file?
+- Difference between public and private subnets in AWS-
+- What is IAM? Difference between role and policy?
+- What is a Load Balancer and how does it work?
+- What is Git branching strategy?
+- How do you monitor applications in production?
+- What is DNS and how does it work?
+- How do you scale an application in Kubernetes?
+- How do you secure container images in Kubernetes?
+- What is the role of Amazon CloudFront in an architecture?
+- How do you design disaster recovery for Amazon RDS?
+- A developer cannot access a S3 bucket- What will you check?
+- You are facing latency issues in an EKS cluster- How do you troubleshoot?
+- AWS Lambda is failing internally- What are your debugging steps?
+- CI/CD pipeline is not able to connect to GitLab- What will you check?
+- Kubernetes is not able to expose a pod- What could be the issue?
+- Pods are running but users are getting 503 errors- How do you debug?
+- Terraform apply failed midway - how do you recover safely?
+- How do you handle secrets securely across multiple environments?
+- Explain the complete request flow from a browser to a Kubernetes pod-
+- Difference between TCP and UDP- Where have you used each?
+- How does DNS resolution work internally?
+- How would you debug high CPU, memory, or disk utilization on a Linux server?
+- Explain Load Balancer, Reverse Proxy, and Ingress with real examples-
+- What happens internally when you run docker run?
+- Difference between CMD and ENTRYPOINT-
+- Why is a pod stuck in CrashloopBackOff? How would you debug it?
+- Difference between Deployment, Statefulset, Daemonset, and Job-
+- Readiness Probe vs Liveness Probe-
+- Kubernetes pods are Running but users receive 503 errors- What will you check?
+- How does Kubernetes Service Discovery work?
+- Explain ConfigMaps and Secrets- How do you manage them across environments?
+- Explain your CI/CD pipeline from code commit to production-
+- How do you implement zero-downtime deployments?
+- How would you optimize a pipeline that takes 25 minutes to complete?
+- How do you implement rollback if deployment
+- How does Terraform handle state locking, and what happens if the lock is lost mid-apply?
+- Explain a real scenario where terraform plan shows no change, but apply still modifies resources-
+- How do you safely manage Terraform state across multiple teams and environments?
+- What problems arise when multiple modules reference the same resource, and how do you design around it?
+- Difference between count and for each- and why switching between them can destroy resources-
+- How do you handle secrets in Terraform without exposing them in state files?
+- Explain drift detection- How do you detect and fix infra drift without downtime?
+- What happens internally when you delete a resource manually from the cloud but not from Terraform?
+- How do you design Terraform modules to be reusable without becoming tightly coupled?
+- Explain depends on vs implicit dependency when does Terraform get it wrong?
+- How do workspaces actually work, and why are they dangerous in large organizations?
+- How do you refactor a Terraform codebase without destroying production resources?
+- What are partial applies, and how do you recover safely from a failed apply?
+- How do provider version mismatches break production, and how do you prevent it?
+- Describe a real incident caused by Terraform state corruption- How did you fix it?
