@@ -1,0 +1,35 @@
+1. Tell me about yourself and the day to day activities.
+2. How much you would rate yourself in writing the dockerfile.
+3. Can you share your screen and write a dockerfile for a python application.
+4. Can you explain each steps and where exactly the image will build.
+5. Why have you chose that base image.
+5. Explain the VPC architecture for the project you have built, explain the flow.
+6. What happens with private and public subnet.
+7. If I have to mask the IP address of the subnet, how can you do it.
+8. Can you write a custom inline policy for the IAM role (Gave a scenario, something with EKS cluster).
+9. How can you do a AWS Cross-Account Communication Using IAM Roles.
+10. Where have you configure S3 buckets and how can you access it.
+11. Can you write a terraform code for creating a s3 bucket with the inline policy attached.(Both provider and resource block)
+12. Can share your screen and search for the features of s3 and add it to the terraform code. 
+13. Explain how do you do cost optimization using Lambda for S3 stale resources.
+14. Write a play book for installing and configuring Java on multiple servers. 
+15. Explain the complete CICD pipeline for an application, what are the stages you would prefer.
+16. How and where have you used / configured the Argo CD to your Jenkins.
+17. Explain the how Argo CD will deploy the changes in Kubernetes.
+18. How can you configure the IAM roles for the service accounts in Kubernetes.
+19. Explain the flow of traffic with respect to pod, Ingress and service.
+20. How the deployment will identify the correct service.
+21. How can you trouble-shoot if the service is not working/creating.
+22. Can you explain blue-green deployment strategy works with writing the manifests for the same.
+23. Explain how do you monitor the application with Prometheus and Grafana. 
+24. What exactly you do with Prometheus, how can you scarp the metrics.
+25. Have you worked on custom helm repos, explain about the charts you worked on.
+26. What is the command to get the processes in Linux.
+27. What is the is the output of df -h command, what all you get ?
+28. Command to see number of CPU's.
+29. Can you write a shell script to find the processes which running on java and get the CPU utilization on the process which is equal to OR grater than 80%.
+30. If the organization don't want to use Docker, How can you containerize an application ?
+31. Difference between ADD and COPY.
+32. If you there is a spike in the CPU, How will you get to know and What do you do ? what are the actions you take ?
+33.Tell me one advantage and one disadvantage of using Argo CD for CD process ?
+34. Do you have any questions for me ?
